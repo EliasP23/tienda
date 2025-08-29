@@ -1,0 +1,89 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+}
+
+.menu {
+  background: #007bff; 
+  padding: 10px;
+}
+
+.menu a {
+  color: #fff; 
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+.extracto {
+  text-align: center;
+  padding: 20px;
+}
+
+.productos {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.grid article img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+  /* Celular */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 992px) {
+  /* Tablet */
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 993px) {
+  /* Escritorio */
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
